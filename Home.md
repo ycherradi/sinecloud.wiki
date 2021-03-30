@@ -1,7 +1,7 @@
 Welcome to the SineCloud wiki!
 
 
-## [Discordance](https://discordanc3.herokuapp.com/)
+## [SineCloud](https://sinecloud.herokuapp.com/)
 - [Feature List](./feature-list)
 - [User Stories](./user-stories)
 - [Frontend Routes](./frontend-routes)
