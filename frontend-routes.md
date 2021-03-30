@@ -5,7 +5,7 @@
 
 ### **Profile** `/profile`
 
-### **Song** - `/song/:id`
+### **Song** - `/songs/:id`
 
 
 
