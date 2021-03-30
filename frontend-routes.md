@@ -5,9 +5,9 @@
 
 ### **Profile** `/profile`
 
-### **Song** - `/songs/:id`
+### **Artist** - `/artists/:artist_id`
 
-
+### **Song** - `artists/:artist_id/songs/:song_id`
 
 
 
