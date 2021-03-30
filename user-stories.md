@@ -40,7 +40,7 @@ As an unauthorized user, I want to be able to login to the website via a form, s
 
 ## Signup
 
-#### As an unauthorized user, I want to be able to sign up for the website via a signup form, so that I can access Discordance.
+#### As an unauthorized user, I want to be able to sign up for the website via a signup form, so that I can access SineCloud.
 
 ### Questions
 - Will the user enter a username and an email address to signup?
@@ -67,21 +67,21 @@ As an unauthorized user, I want to be able to login to the website via a form, s
 
 
 ## Demo User
-As a first-time user who just wants to demo Discordance, I want to be able to try out the site with a demo user login via a single button click on the login and signup form, so that I can access Discordance without having to go through the trouble of creating a new account.
+As a first-time user who just wants to demo SineCloud, I want to be able to try out the site with a demo user login via a single button click on the login and signup form, so that I can access SineCloud without having to go through the trouble of creating a new account.
 
 ### Questions 
-- Can demo users view servers and channels that they are members of? 
-- Should the demo user be able to discover new servers that they aren't members of?
-- Should the demo users be able to post messages in channels? 
+- Can demo users view songs? 
+- Should the demo user be able to discover new songs?
+- Should the demo users be able to post comments about songs? 
 
 ### Acceptance Criteria
 - When I choose the demo user option
         - Then I will be redirected to the Home page with login "demo"
         - I will be logged in as a demo user
 - Given that I am a demo user
-    - Then I will be able to access and view pre-populated servers and channels.
-    - Them I will be able to discover new servers on the Home Page.
-    - Then I will be able to post persisting messages under the name "demo".
+    - Then I will be able to access and view pre-populated songs.
+    - Them I will be able to discover new songs on the Home Page.
+    - Then I will be able to post persisting comments about songs under the name "demo".
     - Then I will have all features of a logged-in user under "demo".
 
 ## Logout
