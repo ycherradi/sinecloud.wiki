@@ -109,6 +109,10 @@ As a user, when I access the home page there is a populated list of songs. I wan
 - What will I be able to see on a Song page?
 
 ### Acceptance Criteria
+- Given that I am a logged-in user,
+    - Then I am redirected to the home page where I can see songs by genre
+    - I will be able to search for songs by the search bar on the navbar at the top of the page
+
 - Given that I am a logged-in user, when I click on a `Song`
     - Then I am redirected to the Song page /songs/id
     - I will be able to see the name of the song, description, artist name, comments, and play the song
