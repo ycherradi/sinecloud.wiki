@@ -79,7 +79,7 @@ As a first-time user who just wants to demo SineCloud, I want to be able to try 
         - Then I will be redirected to the Home page with login "demo"
         - I will be logged in as a demo user
 - Given that I am a demo user
-    - Then I will be able to access and view pre-populated songs.
+    - Then I will be able to access and view pre-populated songs by genre.
     - Them I will be able to discover new songs on the Home Page.
     - Then I will be able to post persisting comments about songs under the name "demo".
     - Then I will have all features of a logged-in user under "demo".
