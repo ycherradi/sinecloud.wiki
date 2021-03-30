@@ -7,7 +7,7 @@
 
 ### **Artist** - `/artists/:artist_id`
 
-### **Song** - `artists/:artist_id/songs/:song_id`
+### **Song** - `/artists/:artist_id/songs/:song_id`
 
 
 
