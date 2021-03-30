@@ -25,10 +25,15 @@ Welcome to the SineCloud wiki!
 
 - Logged in users can comment on songs
 
-## 6. User pages
+## 6. User Artist Page
+
+- Logged in user has an artist page that includes:
+  - their image, short bio, and uploaded songs
+
+## 7. User Profile Page
 
 - Logged in user has a profile page that includes:
-  - Uploaded Songs
+  - Uploaded Songs, playlists, likes, and artists they are following
 
 ## BONUS
    - Wave Forms
